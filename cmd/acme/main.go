@@ -8,7 +8,7 @@ import (
 	"github.com/ozinkovskyi/acme-cli/internal/commands"
 )
 
-const version = "1.2.0"
+const version = "1.2.1"
 
 func main() {
 	root := &cobra.Command{

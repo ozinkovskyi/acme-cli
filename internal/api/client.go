@@ -51,7 +51,7 @@ func (c *Client) Request(method, path string, body any, out any) error {
 	}
 	req.Header.Set("Authorization", "Bearer "+c.APIKey)
 	req.Header.Set("Content-Type", "application/json")
-	req.Header.Set("User-Agent", "acme-cli/1.2.0")
+	req.Header.Set("User-Agent", "acme-cli/1.2.1")
 
 	resp, err := c.HTTP.Do(req)
 	if err != nil {
