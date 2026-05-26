@@ -52,3 +52,7 @@ acme completion fish > ~/.config/fish/completions/acme.fish
 `acme login --api-key $KEY` stores the key at `~/.acme/credentials` (mode 0600). On Windows, this is `%USERPROFILE%\.acme\credentials`.
 
 Don't commit this file. It's `.gitignore`'d by default in most user configs but always verify.
+
+## Output redaction
+
+The CLI redacts the API key in error logs. The credentials file is mode 0600 so `ps` and friends never see it on the command line.
